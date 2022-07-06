@@ -1,3 +1,4 @@
+# Home
 This data pack adds a scoreboard objective for every statistic that is in the game. If you noticed that I missed any, please report them in the [Issue Tracker](https://github.com/RandomGgames/Statistics-Data-Pack/issues)
 
 ## Types
@@ -133,5 +134,5 @@ Objective names are generated using the ID of the statistic, however most have t
 |Zombified|Zmbif|
 </p></details>
 
-# All IDs and their types
+## All IDs and their types
 For the full list of tracked statistic IDs, see the [Statistics](https://github.com/RandomGgames/Statistics-Data-Pack/wiki/All-Statistics) page.
