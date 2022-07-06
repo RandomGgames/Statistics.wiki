@@ -132,3 +132,6 @@ Objective names are generated using the ID of the statistic, however most have t
 |Yellow|Ylw|
 |Zombified|Zmbif|
 </p></details>
+
+# All IDs and their types
+For the full list of tracked statistic IDs, see the [Statistics](https://github.com/RandomGgames/Statistics-Data-Pack/wiki/All-Statistics) page.
