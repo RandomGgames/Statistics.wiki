@@ -1,3 +1,3 @@
-For an explanation and example of how objectives are named, see [Name format](https://github.com/RandomGgames/Statistics-Data-Pack/wiki/Name-format)
+This data pack adds a scoreboard objective for every statistic that is in the game.
 
-For a full list of objectives, see the [Full-List](https://github.com/RandomGgames/Statistics-Data-Pack/wiki/Full-List)
+If I missed any, please report them in the [Issue Tracker](https://github.com/RandomGgames/Statistics-Data-Pack/issues)
