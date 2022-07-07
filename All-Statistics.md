@@ -1,7 +1,7 @@
 ### NOTE: 
 Single and Custom do not have prefixes and are just the ID for the objective name. Others start with the column title.
 
-## IDs
+### IDs
 | ID                                 | Single | Custom | Mined | Broken | Crafted | Used  | Picked Up | Dropped | Killed | Killed By |
 |------------------------------------|--------|--------|-------|--------|---------|-------|-----------|---------|--------|-----------|
 | acacia_boat                        | FALSE  | FALSE  | FALSE | TRUE   | TRUE    | TRUE  | TRUE      | TRUE    | FALSE  | FALSE     |
