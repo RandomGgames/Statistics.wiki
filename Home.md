@@ -3,8 +3,8 @@ This data pack adds a scoreboard objective for every statistic that is in the ga
 
 Scoreboards can be displayed on the sidebar using the command `/scoreboard objectives setdisplay sidebar OBJECTIVE` or in the player list with `/scoreboard objectives setdisplay list OBJECTIVE`
 
-Since there are so many scoreboard objectives, to uninstall the pack and delete all scoreboards, run the command `/function disable:statistics`.
-
+### How do I remove it?
+This pack comes with the command `/function disable:statistics` which will remove all scoreboard objectives and disables the data pack automatically.
 
 ### All IDs and their types
 See the [Statistics](https://github.com/RandomGgames/Statistics/wiki/All-Statistics) page.
